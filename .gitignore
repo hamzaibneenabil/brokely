@@ -1,0 +1,40 @@
+# Build outputs
+*.apk
+*.aab
+*.idsig
+build/
+android/build/
+android/app/build/
+.gradle/
+# Signing / secrets — never commit
+*.keystore
+*.jks
+keystore.properties
+local.properties
+.env
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
+node_modules/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
