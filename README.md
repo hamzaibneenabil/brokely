@@ -74,4 +74,4 @@ Minimal, Apple-inspired, quiet-luxury dark theme: near-black background, frosted
 
 ## Licence
 
-To be decided.
+MIT. See [LICENSE](LICENSE).
